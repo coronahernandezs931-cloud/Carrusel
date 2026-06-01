@@ -1,0 +1,26 @@
+body{
+    background-color: rgb(64, 57, 57);
+}
+
+p,h4,h5{
+    color: antiquewhite;
+}
+.barra_navegacion{
+    border: 2px solid wheat;
+    text-align: center;
+}
+.contenido,p,h5{
+    color: aliceblue;
+    font-style: italic;
+    text-align: center;
+}
+.pie_pagina{
+    text-align: center;
+    border: 2px solid wheat;
+    padding: 0%;
+    margin: 0%;
+}
+.pie_pagina p{
+    padding: 0%;
+    margin: 0%;
+}
